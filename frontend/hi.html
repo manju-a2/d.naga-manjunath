@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Biodata Form</title>
+</head>
+<body>
+    <h1>Student Biodata Form</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Personal Details
+            <input type="date" id="dob" name="dob"><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label><br>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label><br><br>
+
+            
+        </fieldset>
+
+        <fieldset>
+            <legend>Academic Details</legend>
+            <label for="course">Course:</label><br>
+            <select id="course" name="course">
+                <option value="">Select Course</option>
+                <option value="computer_science">Computer Science</option>
+            </select><br><br>
+
+            <label for="roll_no">Roll Number:</label><br>
+            <input type="text" id="roll_no" name="roll_no"><br><br>
+        </fieldset>
+
+        <input type="submit" value="Submit Biodata">
+        <input type="reset" value="Reset Form">
+    </form>
+</body>
+</html>
